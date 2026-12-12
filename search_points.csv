@@ -1,0 +1,266 @@
+point_id,site_uid,name,kind,status,verdict,center_source,lat,lon,radius_m,has_truth,has_click,click_lat,click_lon,fold_s1,fold_s2,fold_s3
+gs_9e643c8c23_osm,gs_9e643c8c23,"-20.000,146.422",gateway,mapped,here,osm,-19.999592,146.421803,500,1,1,-19.999592,146.421803,0,0,3
+gs_d70495fa45_osm,gs_d70495fa45,"-23.667,147.503",gateway,mapped,here,osm,-23.666671,147.502664,500,1,1,-23.666671,147.502664,3,1,2
+gs_f552b95fba_osm,gs_f552b95fba,"-26.908,150.892",gateway,mapped,here,osm,-26.907984,150.891661,500,1,1,-26.907984,150.891661,3,2,1
+gs_9ccfba2921_osm,gs_9ccfba2921,"-29.057,150.045",gateway,mapped,here,osm,-29.057455,150.045173,500,1,1,-29.057493852679915,150.04516467195182,3,2,0
+gs_cd2c3231e2_osm,gs_cd2c3231e2,"-30.440,149.684",gateway,mapped,here,osm,-30.439751,149.683618,500,1,1,-30.439797092215144,149.68365771155882,3,1,1
+gs_2f60bc7ccc_osm,gs_2f60bc7ccc,"-30.848,115.620",gateway,mapped,here,osm,-30.848139,115.61967,500,1,1,-30.848139,115.61967,1,1,2
+gs_331feae426_osm,gs_331feae426,"-33.436,149.522",gateway,mapped,here,osm,-33.436463,149.522249,500,1,1,-33.436463,149.522249,2,3,1
+gs_7b615e38b9_osm,gs_7b615e38b9,"-35.572,139.817",gateway,mapped,here,osm,-35.571692,139.817313,500,1,1,-35.571692,139.817313,2,0,0
+gs_46aa55f063_osm,gs_46aa55f063,"-36.026,144.500",gateway,mapped,here,osm,-36.025712,144.500002,500,1,1,-36.025712,144.500002,0,3,3
+gs_b410c6409c_osm,gs_b410c6409c,"-37.953,144.328",gateway,mapped,here,osm,-37.953186,144.328194,500,1,1,-37.953186,144.328194,0,1,3
+gs_38a6845c2d_osm,gs_38a6845c2d,"-38.518,145.951",gateway,mapped,here,osm,-38.518045,145.951312,500,1,1,-38.518045,145.951312,0,1,1
+gs_a5eeaf2e6f_osm,gs_a5eeaf2e6f,"24.749,125.283",gateway,mapped,none,osm,24.749254,125.283373,500,0,0,0.0,0.0,-1,-1,-1
+gs_02967f384f_osm,gs_02967f384f,"3.069,101.453",gateway,mapped,here,osm,3.068803,101.45277,500,1,1,3.068803,101.45277,0,1,1
+gs_76fc0532df_fcc,gs_76fc0532df,"Anchorage, AK",gateway,operational,here,fcc,61.18575,-149.876389,500,0,1,61.18575,-149.876389,-1,-1,-1
+gs_f94c66d93b_fcc,gs_f94c66d93b,"Fairbanks, AK",gateway,operational,none,fcc,64.805167,-147.500222,500,0,0,0.0,0.0,-1,-1,-1
+gs_58846f44f7_fcc,gs_58846f44f7,"Ketchikan, AK",gateway,operational,here,fcc,55.3737,-131.718989,500,1,1,55.373812780034804,-131.71881438289986,1,1,0
+gs_3b2465e208_fcc,gs_3b2465e208,"Kuparuk, AK Gateway",gateway,licensed,here,fcc,70.317667,-148.941194,500,0,1,70.31778587774696,-148.9417204044977,-1,-1,-1
+gs_fd0dc60945_fcc,gs_fd0dc60945,"Nome, AK",other,operational,here,fcc,64.5035,-165.428306,500,1,1,64.50341388948014,-165.42865160286854,2,0,1
+gs_b8134c32a4_fcc,gs_b8134c32a4,"Poker Flat, Alaska",other,licensed_pending,none,fcc,65.117517,-147.432431,500,0,0,0.0,0.0,-1,-1,-1
+gs_0cc264cc36_fcc,gs_0cc264cc36,"The ""Barrow"" Gateway",gateway,licensed_pending,none,fcc,71.27475,-156.803972,500,0,0,0.0,0.0,-1,-1,-1
+gs_744912f094_fcc,gs_744912f094,"The ""CGW Sitka"" Gateway",community_gateway,licensed_pending,unsure,fcc,57.050553,-135.335378,500,0,0,0.0,0.0,-1,-1,-1
+gs_a5c192581c_fcc,gs_a5c192581c,"Unalaska, AK",other,planned,here,fcc,53.860278,-166.504861,500,1,1,53.86041399133761,-166.50527551428132,3,3,0
+gs_3b5c0b4478_fcc,gs_3b5c0b4478,"Blountsville, AL",gateway,planned,here,fcc,34.098444,-86.578528,500,1,1,34.09812069844216,-86.57848085155675,1,0,0
+gs_515e7b86d0_fcc,gs_515e7b86d0,"Oxford, AL",other,operational,none,fcc,33.593639,-85.876833,500,0,0,0.0,0.0,-1,-1,-1
+gs_7ce5679f07_fcc,gs_7ce5679f07,"Robertsdale, AL",gateway,operational,here,fcc,30.567,-87.646,500,1,1,30.567183945189544,-87.64631114992883,2,2,2
+gs_3afd3f8eef_fcc,gs_3afd3f8eef,"Mesa, AZ",gateway,operational,here,fcc,33.421167,-111.85925,500,0,1,33.421319129137935,-111.85923388103011,-1,-1,-1
+gs_d65ac3c96c_fcc,gs_d65ac3c96c,"Phoenix, AZ",gateway,operational,here,fcc,33.684058,-112.098258,500,1,1,33.68514195558207,-112.0973041534537,3,0,2
+gs_095bda0684_fcc,gs_095bda0684,Roll AZ Gateway,gateway,licensed,here,fcc,32.8155,-113.798056,500,1,1,32.81530814139661,-113.7976999682915,1,2,0
+gs_8d4f6d3d48_fcc,gs_8d4f6d3d48,"The ""Agua Fria"" Gateway",gateway,licensed_pending,none,fcc,34.329187,-112.11805,500,0,0,0.0,0.0,-1,-1,-1
+gs_6c15fd12c2_fcc,gs_6c15fd12c2,'Anotha One' in GW,gateway,licensed,here,fcc,33.924306,-118.318444,500,1,1,33.9244185589753,-118.31845481818073,1,1,0
+gs_82f3b3afdd_fcc,gs_82f3b3afdd,"Adelanto, CA",gateway,planned,here,fcc,34.604028,-117.454361,500,1,1,34.60328589185705,-117.4547779740468,0,2,2
+gs_471c60c652_fcc,gs_471c60c652,"Arbuckle, CA",gateway,planned,unsure,fcc,39.057528,-122.063583,500,0,1,39.05742254275651,-122.06377079546421,-1,-1,-1
+gs_3d559273b2_fcc,gs_3d559273b2,"Arvin, CA",gateway,planned,none,fcc,35.162056,-118.878361,500,0,0,0.0,0.0,-1,-1,-1
+gs_0abd58e095_fcc,gs_0abd58e095,"Banning, CA",gateway,operational,none,fcc,33.919067,-116.849439,500,0,0,0.0,0.0,-1,-1,-1
+gs_d79a820be1_fcc,gs_d79a820be1,"Chico, CA",gateway,operational,none,fcc,39.775361,-121.919861,500,0,0,0.0,0.0,-1,-1,-1
+gs_4bae2f365d_fcc,gs_4bae2f365d,"Fremont, CA",gateway,operational,none,fcc,37.492056,-121.936722,500,0,0,0.0,0.0,-1,-1,-1
+gs_a819096f22_fcc,gs_a819096f22,"Hawthorne, CA",other,operational,here,fcc,33.921194,-118.326083,500,0,1,33.92112409838966,-118.32595672182286,-1,-1,-1
+gs_22b47820b5_fcc,gs_22b47820b5,"Hawthorne, CA Gatewa",gateway,licensed,here,fcc,33.920139,-118.332417,500,0,1,33.919982915232175,-118.33228698573535,-1,-1,-1
+gs_ffe6a1a83b_fcc,gs_ffe6a1a83b,Middle Out Gateway,gateway,licensed,none,fcc,37.242139,-121.7815,500,0,0,0.0,0.0,-1,-1,-1
+gs_fe14bdad82_fcc,gs_fe14bdad82,"Niland, CA",gateway,operational,here,fcc,33.220528,-115.466778,500,1,1,33.22077102999054,-115.46656921677591,1,2,1
+gs_43702493b5_fcc,gs_43702493b5,"Pine Valley, CA",other,operational,here,fcc,32.701417,-116.365111,500,1,1,32.700924834629774,-116.36503525763078,0,2,0
+gs_d1069f08ec_fcc,gs_d1069f08ec,"Robbins, CA",gateway,operational,none,fcc,38.875,-121.707056,500,0,0,0.0,0.0,-1,-1,-1
+gs_945065015b_fcc,gs_945065015b,"San Jose, CA",other,operational,none,fcc,37.242194,-121.784389,500,0,0,0.0,0.0,-1,-1,-1
+gs_861addb2d4_fcc,gs_861addb2d4,"Santa Clara, CA",other,operational,none,fcc,37.399194,-121.980333,500,0,0,0.0,0.0,-1,-1,-1
+gs_f6063ff25e_fcc,gs_f6063ff25e,"Sunnyvale, CA",other,operational,none,fcc,37.411667,-122.021667,500,0,0,0.0,0.0,-1,-1,-1
+gs_cb16001480_fcc,gs_cb16001480,"The ""Alligator Lizards"" Gateway",gateway,licensed_pending,none,fcc,34.247222,-119.227,500,0,1,34.247222,-119.227,-1,-1,-1
+gs_72eea74c00_fcc,gs_72eea74c00,"The ""Going Up"" Gateway",gateway,licensed_pending,none,fcc,33.920417,-118.337,500,0,0,0.0,0.0,-1,-1,-1
+gs_6721743482_fcc,gs_6721743482,"The ""Metal Thrasher"" Gateway",gateway,licensed_pending,none,fcc,33.987443,-118.236217,500,0,0,0.0,0.0,-1,-1,-1
+gs_0c63e34321_fcc,gs_0c63e34321,"The ""Orange Empire"" Gateway",gateway,licensed_pending,none,fcc,34.062832,-117.634872,500,0,0,0.0,0.0,-1,-1,-1
+gs_f5bd53c943_fcc,gs_f5bd53c943,"The ""Salad Bowl"" Gateway",gateway,licensed_pending,none,fcc,36.337829,-121.256473,500,0,0,0.0,0.0,-1,-1,-1
+gs_f4a85de22b_fcc,gs_f4a85de22b,"The ""Stockton Slap"" Gateway",gateway,licensed_pending,none,fcc,37.98681,-121.287103,500,0,0,0.0,0.0,-1,-1,-1
+gs_f40cff39e9_fcc,gs_f40cff39e9,"The ""Vallejo Pomo"" Gateway",gateway,licensed_pending,none,fcc,38.176246,-122.252059,500,0,0,0.0,0.0,-1,-1,-1
+gs_00e39a06d7_fcc,gs_00e39a06d7,"The ""Vandenberg AFB"" Gateway",gateway,licensed,here,fcc,34.71925,-120.532503,500,1,1,34.719333576177874,-120.53240081999877,2,3,1
+gs_9b84b12f4a_fcc,gs_9b84b12f4a,The Downtown LA GW,gateway,licensed,none,fcc,34.060667,-118.188278,500,0,1,34.060667,-118.188278,-1,-1,-1
+gs_05bb3e9150_fcc,gs_05bb3e9150,The Lebron Gateway,gateway,licensed_pending,none,fcc,34.047861,-118.255667,500,0,0,0.0,0.0,-1,-1,-1
+gs_154ff575c2_fcc,gs_154ff575c2,The Mission Gateway,gateway,licensed_pending,none,fcc,36.833278,-121.532,500,0,0,0.0,0.0,-1,-1,-1
+gs_5aae1cd4e9_fcc,gs_5aae1cd4e9,The Walsh Gateway,gateway,licensed,none,fcc,37.370444,-121.969167,500,0,0,0.0,0.0,-1,-1,-1
+gs_29c2752e68_fcc,gs_29c2752e68,"Tulelake, CA",gateway,operational,here,fcc,41.643972,-121.32925,500,1,1,41.64393745242062,-121.32903849147019,2,0,2
+gs_edd19c83a1_fcc,gs_edd19c83a1,Yet Another HT GW,gateway,licensed,none,fcc,33.92405,-118.321028,500,0,0,0.0,0.0,-1,-1,-1
+gs_ca1247d53c_fcc,gs_ca1247d53c,"Centennial, CO",gateway,operational,here,fcc,39.591889,-104.846944,500,1,1,39.591889,-104.846944,1,0,3
+gs_c65f3e94f5_fcc,gs_c65f3e94f5,"Debeque, CO",gateway,operational,none,fcc,39.288972,-108.205028,500,0,0,0.0,0.0,-1,-1,-1
+gs_656d12fb4d_fcc,gs_656d12fb4d,"Elbert, CO",gateway,operational,here,fcc,39.291972,-104.505222,500,1,1,39.292564271670344,-104.50456112413661,1,3,3
+gs_d22bc2728a_fcc,gs_d22bc2728a,"Watkins, CO",gateway,operational,here,fcc,39.75825,-104.617028,500,0,1,39.75781252074743,-104.61675331372038,-1,-1,-1
+gs_abbb12aaf2_osm,gs_abbb12aaf2,"Bridgewater, CT",gateway,operational,here,osm,41.545297,-73.354318,500,1,1,41.545297,-73.354318,3,1,3
+gs_0c6ba0a4e6_fcc,gs_0c6ba0a4e6,'Club Space' Gateway,gateway,licensed,none,fcc,25.782647,-80.193158,500,0,0,0.0,0.0,-1,-1,-1
+gs_567edfeece_fcc,gs_567edfeece,"Cape Canaveral, FL",gateway,planned,here,fcc,28.543417,-80.666639,500,0,1,28.543560633574543,-80.66662898300588,-1,-1,-1
+gs_591d7016c2_fcc,gs_591d7016c2,"Ft. Lauderdale, FL",gateway,operational,here,fcc,26.191106,-80.193436,500,1,1,26.19093247070354,-80.1934685433052,0,3,3
+gs_c3a5f258b6_fcc,gs_c3a5f258b6,"Kenansville, FL",gateway,operational,here,fcc,27.875417,-81.030444,500,1,1,27.876108868685765,-81.03037703177368,3,1,2
+gs_ded7955c44_fcc,gs_ded7955c44,"Miami, FL",other,operational,unsure,fcc,25.7915,-80.379694,500,0,0,0.0,0.0,-1,-1,-1
+gs_35747e2d0a_fcc,gs_35747e2d0a,"Perry, FL",gateway,operational,here,fcc,30.061583,-83.580528,500,0,1,30.06148817281538,-83.58031030521198,-1,-1,-1
+gs_fffbf6fc65_fcc,gs_fffbf6fc65,"Port St. Lucie, FL",gateway,operational,none,fcc,27.281278,-80.483139,500,0,0,0.0,0.0,-1,-1,-1
+gs_d4943a0bcd_fcc,gs_d4943a0bcd,Punta Gorda FL Gatew,gateway,licensed,here,fcc,27.019667,-81.762028,500,1,1,27.01966555172812,-81.76232219163968,3,2,2
+gs_09c9d6fcea_fcc,gs_09c9d6fcea,The Florida Keys GW,gateway,licensed,here,fcc,24.713444,-81.087694,500,1,1,24.71336479726039,-81.08744411345295,2,3,1
+gs_4e2dcecb19_fcc,gs_4e2dcecb19,"Clarksville, GA",other,operational,unsure,fcc,34.6485,-83.547333,500,0,1,34.648612171330285,-83.54657891835757,-1,-1,-1
+gs_3b2052ae63_fcc,gs_3b2052ae63,"Gordon, GA",gateway,operational,none,fcc,32.841056,-83.253833,500,0,0,0.0,0.0,-1,-1,-1
+gs_c5d629bc62_fcc,gs_c5d629bc62,Limit of Physics GW,gateway,licensed,none,fcc,33.8955,-84.453556,500,0,0,0.0,0.0,-1,-1,-1
+gs_5cfb769768_fcc,gs_5cfb769768,"Norcross, GA",other,operational,here,fcc,33.954972,-84.197972,500,1,1,33.954972,-84.197972,2,0,2
+gs_cc601959c2_fcc,gs_cc601959c2,Ponce City Market GW,gateway,licensed,none,fcc,33.772222,-84.365278,500,0,0,0.0,0.0,-1,-1,-1
+gs_b8a7a1eb21_fcc,gs_b8a7a1eb21,"Riverside, GA",gateway,operational,none,fcc,33.815056,-84.460083,500,0,0,0.0,0.0,-1,-1,-1
+gs_d413a17fdb_fcc,gs_d413a17fdb,"Surrency, GA",gateway,operational,here,fcc,31.682861,-82.269722,500,1,1,31.682397081832416,-82.26899704307449,3,0,0
+gs_69b92126e1_fcc,gs_69b92126e1,The Hotlanta GW,gateway,licensed,here,fcc,33.733472,-84.424639,500,0,1,33.733472,-84.424639,-1,-1,-1
+gs_c4ef4326dd_fcc,gs_c4ef4326dd,"Thomaston, GA",gateway,operational,here,fcc,32.947083,-84.261806,500,1,1,32.947083,-84.261806,1,0,2
+gs_8ca0cf8df7_fcc,gs_8ca0cf8df7,"Piti, GU",other,operational,none,fcc,13.415617,144.687867,500,0,0,0.0,0.0,-1,-1,-1
+gs_54d2cb79e5_fcc,gs_54d2cb79e5,"Pott's Junction, GU",gateway,planned,here,fcc,13.616361,144.858722,500,0,1,13.616337386655834,144.85867873676153,-1,-1,-1
+gs_98fd6095cd_fcc,gs_98fd6095cd,"Tumon, GU",gateway,planned,here,fcc,13.502806,144.805194,500,0,1,13.502821494858441,144.80525869553327,-1,-1,-1
+gs_723baa0aa4_fcc,gs_723baa0aa4,"Honolulu, HI",gateway,operational,none,fcc,21.315,-157.866417,500,0,0,0.0,0.0,-1,-1,-1
+gs_d52af81a1f_fcc,gs_d52af81a1f,"Kaua'i, HI",gateway,operational,none,fcc,21.999361,-159.378028,500,0,0,0.0,0.0,-1,-1,-1
+gs_7a7945c12b_fcc,gs_7a7945c12b,"Kihei, HI",gateway,operational,here,fcc,20.746,-156.432,500,1,1,20.74621391732508,-156.4320686936175,2,3,2
+gs_08870db908_fcc,gs_08870db908,"Molokai, HI",gateway,operational,none,fcc,21.109333,-157.063944,500,0,0,0.0,0.0,-1,-1,-1
+gs_487afbb27b_fcc,gs_487afbb27b,"Wailuku, HI",gateway,operational,none,fcc,20.900528,-156.504611,500,0,0,0.0,0.0,-1,-1,-1
+gs_36a036053c_fcc,gs_36a036053c,DesMoines IA Gateway,gateway,licensed,none,fcc,41.541306,-93.825806,500,0,0,0.0,0.0,-1,-1,-1
+gs_1cae02c6f0_fcc,gs_1cae02c6f0,"Dubuque, IA",gateway,operational,here,fcc,42.444611,-90.6785,500,1,1,42.444611,-90.6785,0,3,2
+gs_9de254a125_fcc,gs_9de254a125,"Boise, ID",gateway,operational,none,fcc,43.581083,-116.289972,500,0,0,0.0,0.0,-1,-1,-1
+gs_3f72f9a80b_fcc,gs_3f72f9a80b,"Colburn, ID",gateway,operational,here,fcc,48.34525,-116.439333,500,1,1,48.345146283794726,-116.43950544613894,0,0,1
+gs_7992fc1088_fcc,gs_7992fc1088,"Dubois, ID",gateway,operational,here,fcc,44.170361,-112.225139,500,0,1,44.170361,-112.225139,-1,-1,-1
+gs_7dd0e1e977_fcc,gs_7dd0e1e977,"Broadview, IL",gateway,operational,here,fcc,41.855028,-87.858944,500,1,1,41.85509537215193,-87.85884128943276,3,1,3
+gs_4c55e6d0f8_fcc,gs_4c55e6d0f8,"Chicago, IL",gateway,operational,none,fcc,41.841362,-87.671112,500,0,0,0.0,0.0,-1,-1,-1
+gs_890e55e52d_fcc,gs_890e55e52d,"Clinton, IL",gateway,planned,here,fcc,40.176472,-88.873667,500,0,1,40.17643726911803,-88.87355026088365,-1,-1,-1
+gs_906aaed1b6_fcc,gs_906aaed1b6,"Lisle, IL",gateway,operational,here,fcc,41.800642,-88.096092,500,0,1,41.800642,-88.096092,-1,-1,-1
+gs_bf45643966_fcc,gs_bf45643966,"Sheffield, IL",gateway,planned,here,fcc,41.361222,-89.743306,500,0,1,41.361222,-89.743306,-1,-1,-1
+gs_831479a9b1_fcc,gs_831479a9b1,"Angola, IN",gateway,planned,here,fcc,41.635528,-84.974,500,0,1,41.635549648713706,-84.97414941909653,-1,-1,-1
+gs_4d8c99aece_fcc,gs_4d8c99aece,"Mt. Ayr, IN Gateway",gateway,licensed,here,fcc,40.926444,-87.295361,500,1,1,40.92659212599549,-87.29520196628884,1,2,0
+gs_4801404963_fcc,gs_4801404963,"Inman, KS",gateway,operational,here,fcc,38.228194,-97.921667,500,1,1,38.22845734763434,-97.92167454748409,3,2,3
+gs_da481b07c6_fcc,gs_da481b07c6,"Lawrence, KS",gateway,operational,here,fcc,39.013889,-95.149389,500,1,1,39.01410045231003,-95.14939893853455,0,3,0
+gs_02cdb54b96_fcc,gs_02cdb54b96,"Elkton, MD",gateway,planned,here,fcc,39.630861,-75.909611,500,0,1,39.63072889693312,-75.90921670857338,-1,-1,-1
+gs_483499f2cf_fcc,gs_483499f2cf,"Frederick, MD",gateway,operational,here,fcc,39.396972,-77.436639,500,1,1,39.396972776064274,-77.43650669581496,2,0,1
+gs_692e1e97f3_fcc,gs_692e1e97f3,"Brunswick, ME",gateway,planned,here,fcc,43.896083,-69.923444,500,0,1,43.89597044648017,-69.92357479191739,-1,-1,-1
+gs_6cf2365af1_fcc,gs_6cf2365af1,"Calais, ME",gateway,operational,none,fcc,45.171417,-67.247639,500,0,0,0.0,0.0,-1,-1,-1
+gs_2cd4747cd2_fcc,gs_2cd4747cd2,"Limestone, ME",gateway,operational,here,fcc,46.914917,-67.919528,500,1,1,46.9151557406299,-67.91987061737852,3,3,3
+gs_d24087e11d_fcc,gs_d24087e11d,"Hillman, MI",gateway,operational,here,fcc,45.07325,-83.900417,500,1,1,45.07325,-83.900417,3,1,2
+gs_da0eb0c738_fcc,gs_da0eb0c738,"Duluth, MN",gateway,operational,here,fcc,46.828083,-92.130417,500,0,1,46.82809385927588,-92.13032893284246,-1,-1,-1
+gs_11aa1b4cac_fcc,gs_11aa1b4cac,"Hitterdal, MN",gateway,operational,here,fcc,46.978917,-96.258028,500,1,1,46.97933182691094,-96.25842600298441,2,0,1
+gs_2e251dc8c6_fcc,gs_2e251dc8c6,"Marcell, MN",gateway,operational,here,fcc,47.593167,-93.692528,500,1,1,47.59283386428268,-93.69289110102348,2,2,3
+gs_e4d288b117_fcc,gs_e4d288b117,"Minneapolis, MN",gateway,operational,none,fcc,44.970889,-93.254389,500,0,0,0.0,0.0,-1,-1,-1
+gs_dc4c857d57_fcc,gs_dc4c857d57,"St James, MN",gateway,operational,none,fcc,44.051506,-94.534614,500,0,0,0.0,0.0,-1,-1,-1
+gs_a55a1bd775_fcc,gs_a55a1bd775,"North Kansas City, MO",gateway,planned,none,fcc,39.137194,-94.577778,500,0,0,0.0,0.0,-1,-1,-1
+gs_15e6766823_fcc,gs_15e6766823,The 'BBQ' GW,gateway,licensed,none,fcc,39.127156,-94.579344,500,0,0,0.0,0.0,-1,-1,-1
+gs_aeb47a40e5_fcc,gs_aeb47a40e5,Warren MO Gateway,gateway,licensed,here,fcc,38.635167,-91.116028,500,1,1,38.63503269961953,-91.11578067324257,1,0,0
+gs_1f54871155_fcc,gs_1f54871155,"Butte, MT",gateway,operational,here,fcc,45.924389,-112.513278,500,1,1,45.9240775713248,-112.51326409396295,1,2,3
+gs_ca8dcf5d66_fcc,gs_ca8dcf5d66,"Conrad, MT",gateway,operational,here,fcc,48.20325,-111.946972,500,1,1,48.20357659344585,-111.94593659244006,2,3,2
+gs_de1c601c82_fcc,gs_de1c601c82,"Chapel Hill, NC",gateway,operational,here,fcc,35.895778,-79.226722,500,1,1,35.895778,-79.226722,0,2,3
+gs_f1ba453f84_fcc,gs_f1ba453f84,"Rolette County, ND",gateway,operational,here,fcc,48.660361,-99.810528,500,1,1,48.66037409353126,-99.81027925367925,0,1,3
+gs_9d3f0eda1f_fcc,gs_9d3f0eda1f,Slope County Gateway,gateway,licensed,here,fcc,46.408389,-103.114583,500,1,1,46.40798286783073,-103.11466153580112,1,3,3
+gs_57da7154c5_fcc,gs_57da7154c5,"Benkelman, NE",gateway,planned,here,fcc,40.104944,-101.51025,500,0,1,40.1053243322879,-101.51137073870078,-1,-1,-1
+gs_40af8ef85c_fcc,gs_40af8ef85c,"Nemaha, NE",gateway,operational,here,fcc,40.333667,-95.815278,500,1,1,40.333982410007955,-95.81494382593091,3,0,3
+gs_9222798fc9_fcc,gs_9222798fc9,"Edison, NJ",gateway,operational,none,fcc,40.521056,-74.345111,500,0,0,0.0,0.0,-1,-1,-1
+gs_66bb5ed595_fcc,gs_66bb5ed595,"Piscataway, NJ",gateway,operational,none,fcc,40.543361,-74.498,500,0,0,0.0,0.0,-1,-1,-1
+gs_1350d5c3a2_fcc,gs_1350d5c3a2,"Secaucus, NJ",gateway,operational,none,fcc,40.785472,-74.068611,500,0,0,0.0,0.0,-1,-1,-1
+gs_f148865f51_fcc,gs_f148865f51,"Sussex, NJ",gateway,operational,none,fcc,41.20175,-74.526278,500,0,0,0.0,0.0,-1,-1,-1
+gs_20e2839d2e_fcc,gs_20e2839d2e,"Weehawken, NJ",gateway,operational,none,fcc,40.761611,-74.025278,500,0,0,0.0,0.0,-1,-1,-1
+gs_b1eb0f25f9_fcc,gs_b1eb0f25f9,"Des Moines, NM",gateway,planned,here,fcc,36.6975,-103.792,500,0,1,36.69736398988865,-103.79190584849316,-1,-1,-1
+gs_42e1110cb5_osm,gs_42e1110cb5,"Sambro Creek, NS",gateway,operational,here,osm,44.464527,-63.613078,500,1,1,44.46451854854845,-63.613125720717264,1,2,2
+gs_7411c839ad_fcc,gs_7411c839ad,"Cal-Nev-Ari, NV",other,operational,here,fcc,35.29875,-114.8745,500,1,1,35.29863330493879,-114.87464318374914,3,2,3
+gs_b82b60c2cb_fcc,gs_b82b60c2cb,Panaca NV Gateway,gateway,licensed,here,fcc,37.783639,-114.692694,500,1,1,37.78350165991835,-114.69261258209414,0,2,1
+gs_72268102ed_fcc,gs_72268102ed,"Beekmantown, NY",gateway,operational,here,fcc,44.79025,-73.479444,500,1,1,44.78998203999613,-73.47992626838588,3,2,2
+gs_158b73be2e_fcc,gs_158b73be2e,"Calverton, NY",gateway,operational,here,fcc,40.908914,-72.797608,500,1,1,40.90900347153405,-72.79733914461285,1,2,1
+gs_129286c49d_fcc,gs_129286c49d,"Flushing, NY",gateway,planned,none,fcc,40.772,-73.834778,500,0,0,0.0,0.0,-1,-1,-1
+gs_96854b8fcd_fcc,gs_96854b8fcd,"Lockport, NY",gateway,operational,here,fcc,43.166556,-78.755111,500,1,1,43.166438467540495,-78.7552522683688,0,3,0
+gs_d59a74d734_fcc,gs_d59a74d734,"Romulus, NY",gateway,planned,here,fcc,42.788111,-76.863306,500,0,1,42.78820777969386,-76.86357607256042,-1,-1,-1
+gs_72bcbb021c_fcc,gs_72bcbb021c,"Westbury, NY",gateway,operational,here,fcc,40.755856,-73.55785,500,0,1,40.7558082260249,-73.55778562517696,-1,-1,-1
+gs_5b65159316_osm,gs_5b65159316,"Te Hana, NZ",gateway,operational,here,osm,-36.236767,174.512155,500,1,1,-36.236767,174.512155,1,3,1
+gs_6be84a5809_fcc,gs_6be84a5809,"Akron, OH",gateway,operational,none,fcc,41.057528,-81.519917,500,0,0,0.0,0.0,-1,-1,-1
+gs_57551d3f13_fcc,gs_57551d3f13,"Savanna, OK",gateway,planned,here,fcc,34.789306,-95.8765,500,0,1,34.78867229365093,-95.8766560052497,-1,-1,-1
+gs_b3c88f08e3_fcc,gs_b3c88f08e3,"Springer, OK",gateway,operational,here,fcc,34.2685,-97.213167,500,1,1,34.26852096816836,-97.2133508809084,2,0,3
+gs_115fa09351_fcc,gs_115fa09351,"Arlington, OR",gateway,planned,here,fcc,45.625528,-120.174778,500,0,1,45.62690498584603,-120.17287359670354,-1,-1,-1
+gs_f15065b0df_fcc,gs_f15065b0df,"Bandon, OR",gateway,operational,here,fcc,43.247556,-124.382778,500,1,1,43.247596038698134,-124.38321681648213,3,1,0
+gs_ee65398b2a_fcc,gs_ee65398b2a,Hillsboro,gateway,operational,none,fcc,45.5677,-122.9166,500,0,0,0.0,0.0,-1,-1,-1
+gs_4fb4b9c278_fcc,gs_4fb4b9c278,"Salem, OR",gateway,operational,here,fcc,44.945278,-122.888556,500,1,1,44.945550083269964,-122.88783516463694,2,2,2
+gs_aeebdc8e28_fcc,gs_aeebdc8e28,"The Dalles, OR",gateway,planned,none,fcc,45.630611,-121.203667,500,0,0,0.0,0.0,-1,-1,-1
+gs_d7eb38f21b_fcc,gs_d7eb38f21b,"Greenville, PA",other,operational,here,fcc,41.433556,-80.333222,500,1,1,41.433698618092976,-80.33391287675454,1,3,3
+gs_5d685cc3bc_fcc,gs_5d685cc3bc,"Port Matilda, PA",gateway,planned,here,fcc,40.806194,-77.995944,500,0,1,40.806194,-77.995944,-1,-1,-1
+gs_6c670ad6e3_fcc,gs_6c670ad6e3,"York, PA",gateway,planned,here,fcc,39.969111,-76.723028,500,0,1,39.968901170310424,-76.72319731316988,-1,-1,-1
+gs_e5006f3373_fcc,gs_e5006f3373,"El Veintiseis, PR",gateway,planned,none,fcc,18.428722,-66.1915,500,0,0,0.0,0.0,-1,-1,-1
+gs_302f1ea364_fcc,gs_302f1ea364,"Ponce, PR",gateway,operational,here,fcc,18.061972,-66.547833,500,1,1,18.06189562925844,-66.54775728593933,1,3,2
+gs_4a1db1f1ea_fcc,gs_4a1db1f1ea,Toa Baja PR Gateway,gateway,licensed,here,fcc,18.431056,-66.192083,500,1,1,18.431004040891526,-66.19204786550512,3,1,1
+gs_ef1c7cafcb_fcc,gs_ef1c7cafcb,"Anderson, SC",gateway,planned,here,fcc,34.444694,-82.670833,500,0,1,34.444753942720766,-82.67068253258722,-1,-1,-1
+gs_38d24cf2fc_fcc,gs_38d24cf2fc,Charleston SC Gateway,gateway,licensed,none,fcc,33.060294,-80.038231,500,0,0,0.0,0.0,-1,-1,-1
+gs_c8a948e70f_fcc,gs_c8a948e70f,"Myrtle Beach, SC",gateway,operational,none,fcc,33.709972,-78.895833,500,0,0,0.0,0.0,-1,-1,-1
+gs_ebb4a0041f_fcc,gs_ebb4a0041f,"Big Ivy, TN",gateway,operational,here,fcc,35.1595,-88.061306,500,1,1,35.15941083896342,-88.06134924161285,0,0,1
+gs_1e194710e4_fcc,gs_1e194710e4,"Bastrop, TX",gateway,operational,none,fcc,30.157944,-97.406861,500,0,0,0.0,0.0,-1,-1,-1
+gs_f52b5fa69d_fcc,gs_f52b5fa69d,"Boca Chica, TX",gateway,operational,unsure,fcc,25.983667,-97.19075,500,0,1,25.983616576414683,-97.19087113972083,-1,-1,-1
+gs_cfe35206ec_fcc,gs_cfe35206ec,"Boca Chica, TX",other,licensed,none,fcc,25.990694,-97.18275,500,0,0,0.0,0.0,-1,-1,-1
+gs_a1ff4a3794_fcc,gs_a1ff4a3794,"Corpus Christi, TX",gateway,operational,here,fcc,27.793111,-97.451917,500,0,1,27.79324420472203,-97.45217323191511,-1,-1,-1
+gs_1cc0ec4fe7_fcc,gs_1cc0ec4fe7,"Dallas, TX",gateway,operational,none,fcc,32.799917,-96.81825,500,0,0,0.0,0.0,-1,-1,-1
+gs_b22dc2a158_fcc,gs_b22dc2a158,"Dumas, TX",gateway,operational,here,fcc,35.80825,-102.031861,500,1,1,35.80818796539091,-102.03155707890754,1,0,2
+gs_0e2c324699_fcc,gs_0e2c324699,"Hamshire, TX Gateway",gateway,licensed,here,fcc,29.859861,-94.312333,500,1,1,29.859987505154727,-94.31230645851768,3,2,0
+gs_85cbfbd212_fcc,gs_85cbfbd212,"Hawkins, TX",gateway,operational,none,fcc,32.613583,-95.29975,500,0,0,0.0,0.0,-1,-1,-1
+gs_355e1cda3e_fcc,gs_355e1cda3e,"Hillsboro, TXGateway",gateway,licensed,here,fcc,32.004472,-97.06325,500,1,1,32.004657334586526,-97.06296017151254,2,3,1
+gs_759cb3e3a5_fcc,gs_759cb3e3a5,"Marshall, TX",gateway,planned,here,fcc,32.53225,-94.430306,500,0,1,32.532015236621405,-94.43032058687184,-1,-1,-1
+gs_4d526e29b0_fcc,gs_4d526e29b0,"McGregor, TX",gateway,operational,here,fcc,31.404917,-97.438139,500,1,1,31.404970225682685,-97.43843711255604,1,3,1
+gs_97508f25d5_fcc,gs_97508f25d5,"New Braunfels, TX",gateway,operational,here,fcc,29.783472,-98.051167,500,1,1,29.783371704501285,-98.05136968411911,0,1,0
+gs_11bde4b72c_fcc,gs_11bde4b72c,"Richardson, TX",gateway,planned,here,fcc,32.964972,-96.711833,500,0,1,32.965229772958374,-96.71259595180452,-1,-1,-1
+gs_215ef763de_fcc,gs_215ef763de,Sanderson TX Gateway,gateway,licensed,here,fcc,30.194,-102.89,500,1,1,30.193736875637,-102.88999963776122,1,0,1
+gs_6d7ee17163_fcc,gs_6d7ee17163,"Sunset, TX",gateway,operational,here,fcc,33.448556,-97.776722,500,1,1,33.44850423275074,-97.77681874539671,2,1,0
+gs_05f0801318_fcc,gs_05f0801318,The First Rodeo,other,licensed,here,fcc,32.719528,-96.761861,500,0,1,32.719708976405876,-96.76162146032479,-1,-1,-1
+gs_10bcacd4ff_fcc,gs_10bcacd4ff,The Mavs Gateway,gateway,licensed,none,fcc,32.910778,-96.871472,500,0,0,0.0,0.0,-1,-1,-1
+gs_bacdc2c5e4_fcc,gs_bacdc2c5e4,"Bluffdale, UT",other,operational,none,fcc,40.47975,-111.904167,500,0,0,0.0,0.0,-1,-1,-1
+gs_6f7416c06a_fcc,gs_6f7416c06a,"Delta, UT",gateway,operational,none,fcc,39.346083,-112.589361,500,0,0,0.0,0.0,-1,-1,-1
+gs_937858f0f1_fcc,gs_937858f0f1,"Howell, UT",gateway,operational,none,fcc,41.836639,-112.435194,500,0,0,0.0,0.0,-1,-1,-1
+gs_5e1be1e791_fcc,gs_5e1be1e791,"Vernon, UT",gateway,operational,here,fcc,40.075694,-112.354944,500,1,1,40.07583680285187,-112.3547540863202,2,3,0
+gs_73e712b9a5_fcc,gs_73e712b9a5,"Wellington, UT",gateway,operational,none,fcc,39.54051,-110.693,500,0,0,0.0,0.0,-1,-1,-1
+gs_f7f8e2dc45_fcc,gs_f7f8e2dc45,"West Jordan, UT",gateway,operational,here,fcc,40.619667,-111.986056,500,0,1,40.61967313842555,-111.98587305653223,-1,-1,-1
+gs_20e3e14d2f_fcc,gs_20e3e14d2f,'Ash Ketchum'Gateway,gateway,licensed,none,fcc,39.015278,-77.459722,500,0,0,0.0,0.0,-1,-1,-1
+gs_7b8287eadf_fcc,gs_7b8287eadf,"Ashburn, VA",other,operational,here,fcc,39.015667,-77.464917,500,0,1,39.015667,-77.464917,-1,-1,-1
+gs_5db32e9ee3_fcc,gs_5db32e9ee3,"Boydton, VA",gateway,planned,none,fcc,36.694194,-78.375722,500,0,0,0.0,0.0,-1,-1,-1
+gs_8f5139072e_fcc,gs_8f5139072e,"Chantilly, VA",gateway,operational,none,fcc,38.910194,-77.472722,500,0,0,0.0,0.0,-1,-1,-1
+gs_5bbc8479f6_fcc,gs_5bbc8479f6,"Sandston, VA",gateway,operational,none,fcc,37.490139,-77.246139,500,0,0,0.0,0.0,-1,-1,-1
+gs_3650cbdf5d_fcc,gs_3650cbdf5d,"Sterling, VA",other,operational,here,fcc,38.984992,-77.423883,500,0,1,38.98504837233433,-77.42383323794745,-1,-1,-1
+gs_f1cb8ca63b_fcc,gs_f1cb8ca63b,The Greedy Tortoise,other,licensed,none,fcc,39.021722,-77.452806,500,0,0,0.0,0.0,-1,-1,-1
+gs_d9e26c49c5_fcc,gs_d9e26c49c5,"Virginia Beach, VA",gateway,operational,here,fcc,36.783806,-76.009278,500,0,1,36.78358599939654,-76.0091964716326,-1,-1,-1
+gs_cdf26cd5f0_fcc,gs_cdf26cd5f0,"Wise, VA",gateway,operational,unsure,fcc,36.977333,-82.528,500,0,0,0.0,0.0,-1,-1,-1
+gs_2861d14cc2_fcc,gs_2861d14cc2,1,other,licensed,unsure,fcc,47.694083,-122.032222,500,0,1,47.69434327623836,-122.03228161002755,-1,-1,-1
+gs_6c6443f500_fcc,gs_6c6443f500,"Bellingham, WA",gateway,operational,here,fcc,48.774028,-122.449111,500,1,1,48.773952646035816,-122.44933300918811,1,3,0
+gs_a53cde608f_fcc,gs_a53cde608f,Brewster TT&C,other,licensed,unsure,fcc,48.148611,-119.701139,500,0,0,0.0,0.0,-1,-1,-1
+gs_f2ba352a65_fcc,gs_f2ba352a65,"Brewster, WA",gateway,operational,none,fcc,48.147,-119.696,500,0,0,0.0,0.0,-1,-1,-1
+gs_563bc3c310_fcc,gs_563bc3c310,Emerald City Gateway,gateway,licensed,none,fcc,47.614472,-122.339,500,0,0,0.0,0.0,-1,-1,-1
+gs_bb882955fa_fcc,gs_bb882955fa,"Kalama, WA",gateway,operational,here,fcc,46.038972,-122.808222,500,1,1,46.03895387828396,-122.80800840682723,2,1,3
+gs_0a11622c7d_fcc,gs_0a11622c7d,"Lynnwood, WA",gateway,operational,,fcc,47.841694,-122.300944,500,0,1,47.841465954506816,-122.30063305992702,-1,-1,-1
+gs_a4cff0b094_fcc,gs_a4cff0b094,"North Bend, WA",gateway,planned,none,fcc,47.482444,-121.761306,500,0,0,0.0,0.0,-1,-1,-1
+gs_afb5b6a232_fcc,gs_afb5b6a232,"Olympia, WA Gateway",gateway,licensed,here,fcc,46.888194,-122.743,500,1,1,46.88822798442584,-122.74286372608056,3,1,1
+gs_4dcad9d6de_fcc,gs_4dcad9d6de,"Prosser, WA",gateway,operational,here,fcc,46.127278,-119.684306,500,1,1,46.12695709116382,-119.68418745081178,0,1,0
+gs_58d928629d_fcc,gs_58d928629d,"Quincy, WA",gateway,planned,none,fcc,47.237806,-119.889139,500,0,0,0.0,0.0,-1,-1,-1
+gs_1f015fd383_fcc,gs_1f015fd383,"Redmond, WA",gateway,operational,here,fcc,47.696278,-122.035306,500,0,1,47.696278,-122.035306,-1,-1,-1
+gs_ed6dfea16a_fcc,gs_ed6dfea16a,"Seattle, WA",gateway,operational,none,fcc,47.583194,-122.325111,500,0,0,0.0,0.0,-1,-1,-1
+gs_2840fbdf82_fcc,gs_2840fbdf82,"Tukwila, WA",other,operational,here,fcc,47.508889,-122.299361,500,1,1,47.508796059347084,-122.29932215341513,2,0,3
+gs_a1a81e9e5a_fcc,gs_a1a81e9e5a,"Merrillan, WI",other,operational,here,fcc,44.406333,-90.814278,500,1,1,44.406333,-90.814278,0,0,0
+gs_ffff1f7838_fcc,gs_ffff1f7838,"Roberts, WI Gateway",gateway,licensed,here,fcc,44.941028,-92.516028,500,1,1,44.941072734730234,-92.51584340954457,0,2,2
+gs_a56d410141_fcc,gs_a56d410141,"Grant District, WV",other,operational,none,fcc,38.977972,-79.146556,500,0,0,0.0,0.0,-1,-1,-1
+gs_0cefe11de1_fcc,gs_0cefe11de1,"Douglas, WY",other,operational,here,fcc,42.740139,-105.350417,500,1,1,42.74030196236148,-105.35096123617663,0,1,2
+gs_9153f82e9f_fcc,gs_9153f82e9f,Thou Shall Not Pass,other,licensed,here,fcc,41.092306,-110.842361,500,1,1,41.09273529651929,-110.84238988640746,0,0,0
+gs_20d3c900a4_osm,gs_20d3c900a4,"Boorowa, Australia",gateway,operational,here,osm,-34.46213,148.705624,500,1,1,-34.46213,148.705624,2,1,1
+gs_76fc0532df_tracker,gs_76fc0532df,"Anchorage, AK",gateway,operational,here,tracker,61.2181,-149.9003,500,0,1,61.18575,-149.876389,-1,-1,-1
+gs_f94c66d93b_tracker,gs_f94c66d93b,"Fairbanks, AK",gateway,operational,none,tracker,64.8378,-147.7164,500,0,0,0.0,0.0,-1,-1,-1
+gs_58846f44f7_tracker,gs_58846f44f7,"Ketchikan, AK",gateway,operational,here,tracker,55.342,-131.636,500,1,1,55.373812780034804,-131.71881438289986,1,1,0
+gs_3b5c0b4478_tracker,gs_3b5c0b4478,"Blountsville, AL",gateway,planned,here,tracker,33.981,-86.5914,500,1,1,34.09812069844216,-86.57848085155675,1,0,0
+gs_7ce5679f07_tracker,gs_7ce5679f07,"Robertsdale, AL",gateway,operational,here,tracker,30.55,-87.71,500,1,1,30.567183945189544,-87.64631114992883,2,2,2
+gs_82f3b3afdd_tracker,gs_82f3b3afdd,"Adelanto, CA",gateway,planned,here,tracker,34.5828,-117.409,500,1,1,34.60328589185705,-117.4547779740468,0,2,2
+gs_471c60c652_tracker,gs_471c60c652,"Arbuckle, CA",gateway,planned,unsure,tracker,39.02,-122.06,500,0,1,39.05742254275651,-122.06377079546421,-1,-1,-1
+gs_3d559273b2_tracker,gs_3d559273b2,"Arvin, CA",gateway,planned,none,tracker,35.2094,-118.8278,500,0,0,0.0,0.0,-1,-1,-1
+gs_656d12fb4d_tracker,gs_656d12fb4d,"Elbert, CO",gateway,operational,here,tracker,39.2239,-104.5347,500,1,1,39.292564271670344,-104.50456112413661,1,3,3
+gs_c3a5f258b6_tracker,gs_c3a5f258b6,"Kenansville, FL",gateway,operational,here,tracker,27.8847,-81.0962,500,1,1,27.876108868685765,-81.03037703177368,3,1,2
+gs_5cfb769768_tracker,gs_5cfb769768,"Norcross, GA",other,operational,here,tracker,33.941,-84.2135,500,1,1,33.954972,-84.197972,2,0,2
+gs_08870db908_tracker,gs_08870db908,"Molokai, HI",gateway,operational,none,tracker,21.1333,-157.0167,500,0,0,0.0,0.0,-1,-1,-1
+gs_3f72f9a80b_tracker,gs_3f72f9a80b,"Colburn, ID",gateway,operational,here,tracker,48.4,-116.55,500,1,1,48.345146283794726,-116.43950544613894,0,0,1
+gs_890e55e52d_tracker,gs_890e55e52d,"Clinton, IL",gateway,planned,here,tracker,40.1536,-88.9645,500,0,1,40.17643726911803,-88.87355026088365,-1,-1,-1
+gs_831479a9b1_tracker,gs_831479a9b1,"Angola, IN",gateway,planned,here,tracker,41.6348,-84.9994,500,0,1,41.635549648713706,-84.97414941909653,-1,-1,-1
+gs_4801404963_tracker,gs_4801404963,"Inman, KS",gateway,operational,here,tracker,38.2319,-97.7725,500,1,1,38.22845734763434,-97.92167454748409,3,2,3
+gs_da481b07c6_tracker,gs_da481b07c6,"Lawrence, KS",gateway,operational,here,tracker,38.9717,-95.2353,500,1,1,39.01410045231003,-95.14939893853455,0,3,0
+gs_02cdb54b96_tracker,gs_02cdb54b96,"Elkton, MD",gateway,planned,here,tracker,39.6068,-75.8333,500,0,1,39.63072889693312,-75.90921670857338,-1,-1,-1
+gs_483499f2cf_tracker,gs_483499f2cf,"Frederick, MD",gateway,operational,here,tracker,39.4143,-77.4105,500,1,1,39.396972776064274,-77.43650669581496,2,0,1
+gs_692e1e97f3_tracker,gs_692e1e97f3,"Brunswick, ME",gateway,planned,here,tracker,43.9145,-69.9653,500,0,1,43.89597044648017,-69.92357479191739,-1,-1,-1
+gs_1f54871155_tracker,gs_1f54871155,"Butte, MT",gateway,operational,here,tracker,46.0038,-112.5348,500,1,1,45.9240775713248,-112.51326409396295,1,2,3
+gs_ca8dcf5d66_tracker,gs_ca8dcf5d66,"Conrad, MT",gateway,operational,here,tracker,48.17,-111.95,500,1,1,48.20357659344585,-111.94593659244006,2,3,2
+gs_57da7154c5_tracker,gs_57da7154c5,"Benkelman, NE",gateway,planned,here,tracker,40.0492,-101.5329,500,0,1,40.1053243322879,-101.51137073870078,-1,-1,-1
+gs_40af8ef85c_tracker,gs_40af8ef85c,"Nemaha, NE",gateway,operational,here,tracker,40.3408,-95.6708,500,1,1,40.333982410007955,-95.81494382593091,3,0,3
+gs_42e1110cb5_tracker,gs_42e1110cb5,"Sambro Creek, NS",gateway,operational,here,tracker,44.4833,-63.6,500,1,1,44.46451854854845,-63.613125720717264,1,2,2
+gs_72268102ed_tracker,gs_72268102ed,"Beekmantown, NY",gateway,operational,here,tracker,44.7629,-73.5754,500,1,1,44.78998203999613,-73.47992626838588,3,2,2
+gs_96854b8fcd_tracker,gs_96854b8fcd,"Lockport, NY",gateway,operational,here,tracker,43.1709,-78.6903,500,1,1,43.166438467540495,-78.7552522683688,0,3,0
+gs_d59a74d734_tracker,gs_d59a74d734,"Romulus, NY",gateway,planned,here,tracker,42.7584,-76.8347,500,0,1,42.78820777969386,-76.86357607256042,-1,-1,-1
+gs_5b65159316_tracker,gs_5b65159316,"Te Hana, NZ",gateway,operational,here,tracker,-36.2667,174.55,500,1,1,-36.236767,174.512155,1,3,1
+gs_b3c88f08e3_tracker,gs_b3c88f08e3,"Springer, OK",gateway,operational,here,tracker,34.2853,-97.1317,500,1,1,34.26852096816836,-97.2133508809084,2,0,3
+gs_115fa09351_tracker,gs_115fa09351,"Arlington, OR",gateway,planned,here,tracker,45.7226,-120.1979,500,0,1,45.62690498584603,-120.17287359670354,-1,-1,-1
+gs_ee65398b2a_tracker,gs_ee65398b2a,Hillsboro,gateway,operational,none,tracker,45.5229,-122.9898,500,0,0,0.0,0.0,-1,-1,-1
+gs_aeebdc8e28_tracker,gs_aeebdc8e28,"The Dalles, OR",gateway,planned,none,tracker,45.5946,-121.1787,500,0,0,0.0,0.0,-1,-1,-1
+gs_d7eb38f21b_tracker,gs_d7eb38f21b,"Greenville, PA",other,operational,here,tracker,41.4028,-80.3812,500,1,1,41.433698618092976,-80.33391287675454,1,3,3
+gs_5d685cc3bc_tracker,gs_5d685cc3bc,"Port Matilda, PA",gateway,planned,here,tracker,40.8015,-78.0489,500,0,1,40.806194,-77.995944,-1,-1,-1
+gs_302f1ea364_tracker,gs_302f1ea364,"Ponce, PR",gateway,operational,here,tracker,18.0111,-66.6141,500,1,1,18.06189562925844,-66.54775728593933,1,3,2
+gs_ef1c7cafcb_tracker,gs_ef1c7cafcb,"Anderson, SC",gateway,planned,here,tracker,34.5034,-82.6501,500,0,1,34.444753942720766,-82.67068253258722,-1,-1,-1
+gs_f52b5fa69d_tracker,gs_f52b5fa69d,"Boca Chica, TX",gateway,operational,unsure,tracker,26.0621,-97.1668,500,0,1,25.983616576414683,-97.19087113972083,-1,-1,-1
+gs_b22dc2a158_tracker,gs_b22dc2a158,"Dumas, TX",gateway,operational,here,tracker,35.8628,-101.9732,500,1,1,35.80818796539091,-102.03155707890754,1,0,2
+gs_759cb3e3a5_tracker,gs_759cb3e3a5,"Marshall, TX",gateway,planned,here,tracker,32.5449,-94.3674,500,0,1,32.532015236621405,-94.43032058687184,-1,-1,-1
+gs_4d526e29b0_tracker,gs_4d526e29b0,"McGregor, TX",gateway,operational,here,tracker,31.44,-97.41,500,1,1,31.404970225682685,-97.43843711255604,1,3,1
+gs_97508f25d5_tracker,gs_97508f25d5,"New Braunfels, TX",gateway,operational,here,tracker,29.703,-98.1245,500,1,1,29.783371704501285,-98.05136968411911,0,1,0
+gs_11bde4b72c_tracker,gs_11bde4b72c,"Richardson, TX",gateway,planned,here,tracker,32.9483,-96.7299,500,0,1,32.965229772958374,-96.71259595180452,-1,-1,-1
+gs_5e1be1e791_tracker,gs_5e1be1e791,"Vernon, UT",gateway,operational,here,tracker,40.09,-112.43,500,1,1,40.07583680285187,-112.3547540863202,2,3,0
+gs_5db32e9ee3_tracker,gs_5db32e9ee3,"Boydton, VA",gateway,planned,none,tracker,36.6677,-78.3875,500,0,0,0.0,0.0,-1,-1,-1
+gs_6c6443f500_tracker,gs_6c6443f500,"Bellingham, WA",gateway,operational,here,tracker,48.7519,-122.4787,500,1,1,48.773952646035816,-122.44933300918811,1,3,0
+gs_f2ba352a65_tracker,gs_f2ba352a65,"Brewster, WA",gateway,operational,none,tracker,48.0962,-119.7806,500,0,0,0.0,0.0,-1,-1,-1
+gs_bb882955fa_tracker,gs_bb882955fa,"Kalama, WA",gateway,operational,here,tracker,46.01,-122.84,500,1,1,46.03895387828396,-122.80800840682723,2,1,3
+gs_a4cff0b094_tracker,gs_a4cff0b094,"North Bend, WA",gateway,planned,none,tracker,47.4957,-121.7868,500,0,0,0.0,0.0,-1,-1,-1
+gs_4dcad9d6de_tracker,gs_4dcad9d6de,"Prosser, WA",gateway,operational,here,tracker,46.2068,-119.7687,500,1,1,46.12695709116382,-119.68418745081178,0,1,0
+gs_58d928629d_tracker,gs_58d928629d,"Quincy, WA",gateway,planned,none,tracker,47.2343,-119.8526,500,0,0,0.0,0.0,-1,-1,-1
+gs_1f015fd383_tracker,gs_1f015fd383,"Redmond, WA",gateway,operational,here,tracker,47.674,-122.1215,500,0,1,47.696278,-122.035306,-1,-1,-1
+gs_a1a81e9e5a_tracker,gs_a1a81e9e5a,"Merrillan, WI",other,operational,here,tracker,44.45,-90.8333,500,1,1,44.406333,-90.814278,0,0,0
+gs_20d3c900a4_tracker,gs_20d3c900a4,"Boorowa, Australia",gateway,operational,here,tracker,-34.4392,148.7142,500,1,1,-34.46213,148.705624,2,1,1

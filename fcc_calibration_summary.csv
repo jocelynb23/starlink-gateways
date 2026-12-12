@@ -1,0 +1,8 @@
+method,sites,dated,coverage,in_fcc_window_all,in_fcc_window_dated,within_1q_of_anchor,median_err_mo,median_abs_err_mo,err_p10_mo,err_p90_mo
+current (date_gateways.py),77,68,0.883,0.506,0.574,0.426,2.694,7.392,-11.695,41.459
+"tuned (5-fold CV, out-of-sample)",77,71,0.922,0.481,0.521,0.394,2.694,7.819,-21.288,39.192
+"current thresholds, earliest step",77,68,0.883,0.584,0.662,0.426,0.23,6.176,-29.277,18.581
+"earliest step, tuned (5-fold CV)",77,70,0.909,0.584,0.643,0.4,-1.33,7.194,-35.299,16.091
+"earliest step, not before 2019-04",77,67,0.87,0.571,0.657,0.448,1.873,5.913,-12.543,37.681
+"largest step, not before 2019-04",77,67,0.87,0.519,0.597,0.448,2.924,6.176,-9.665,42.083
+"current, search limited to FCC window",77,57,0.74,0.74,1.0,0.614,0.361,3.581,-9.665,4.777
