@@ -14,7 +14,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 
-CSV = "fcc_dating_check.csv"
+CSV = "results/fcc_dating_check.csv"
 NEAR_MONTHS = 4.5                   # same "±1 quarter" tolerance as 05_fcc_compare.py
 NO_GATEWAYS_BEFORE = pd.Timestamp("2019-04-01")
 
@@ -126,7 +126,7 @@ fig.text(X, Y - 0.6, "Neither signal alone is reliable: median miss ≈ 7 months
          "Limiting the search to the FCC filing window\nraises agreement to 61% (median miss 3.6 months).",
          fontsize=12, color=INK2, va="top", linespacing=1.45)
 
-fig.savefig("slide_fcc_vs_sentinel.png", dpi=225, facecolor=SURFACE)
-fig.savefig("slide_fcc_vs_sentinel.svg", facecolor=SURFACE)
+fig.savefig("figures/slides/slide_fcc_vs_sentinel.png", dpi=225, facecolor=SURFACE)
+fig.savefig("figures/slides/slide_fcc_vs_sentinel.svg", facecolor=SURFACE)
 print(f"radar within ±1 qtr: {r_hit:.0%} (n={r_n});  clearing: {c_hit:.0%} (n={c_n})")
 print("Wrote slide_fcc_vs_sentinel.png / .svg")

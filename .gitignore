@@ -1,7 +1,7 @@
 .venv/
 __pycache__/
 *.pyc
-fcc_out/.cache/
+data/fcc/.cache/
 *.log
 *.pptx
 *.tif

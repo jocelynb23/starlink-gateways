@@ -30,10 +30,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 # ---------------- settings ----------------
-SENTINEL_CSV = "sentinel_in_vs_ring_quarterly.csv"
-EMB_CSV = "emb_change_timing.csv"
-NAIP_CSV = "naip_check.csv"
-POLY_CSV = "gateway_polygons.csv"
+SENTINEL_CSV = "data/gee_exports/sentinel_in_vs_ring_quarterly.csv"
+EMB_CSV = "data/gee_exports/emb_change_timing.csv"
+NAIP_CSV = "data/gee_exports/naip_check.csv"
+POLY_CSV = "data/labels/gateway_polygons.csv"
 
 WINDOW = 4  # quarters averaged on each side of a candidate step (4 = one full year)
 MIN_VALID = 3  # need at least this many non-missing quarters on each side
@@ -176,7 +176,7 @@ keep = ["poly_id", "site_uid", "name", "gw_lat", "gw_lon", "area_m2", "in_naip",
         "gee_naip_latest", "clearing_quarter", "equipment_quarter", "construction_lag_q",
         "NDVI_quarter", "NDVI_step", "VIS_BRIGHT_quarter", "VIS_BRIGHT_step", "VV_quarter", "VV_step",
         "est_build_year", "est_local_drop", "emb_agrees", "classifier_missed", "flags"]
-out[keep].sort_values(["flags", "name"]).to_csv("build_dates.csv", index=False)
+out[keep].sort_values(["flags", "name"]).to_csv("results/build_dates.csv", index=False)
 
 # ---------------- summary ----------------
 n = len(res)
@@ -219,7 +219,7 @@ if len(d):
     ax.set_title("Estimated Starlink gateway construction (Sentinel step date, by quarter)")
     ax.legend()
     fig.tight_layout()
-    fig.savefig("build_timeline.png", dpi=150)
+    fig.savefig("figures/build_timeline.png", dpi=150)
 
 flagged = res[res["flags"] != ""].head(20)
 if len(flagged):
@@ -242,6 +242,6 @@ if len(flagged):
     fig.suptitle("Flagged polygons — blue: NDVI contrast, red: VV contrast; "
                  "dashed: green clearing, red equipment, black NAIP date", fontsize=10)
     fig.tight_layout()
-    fig.savefig("flagged_sites.png", dpi=130)
+    fig.savefig("figures/flagged_sites.png", dpi=130)
 
 print("\nWrote build_dates.csv, build_timeline.png" + (", flagged_sites.png" if len(flagged) else ""))

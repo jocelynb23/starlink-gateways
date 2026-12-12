@@ -40,7 +40,7 @@ def style(ax):
 
 
 # ---------------- data ----------------
-b = pd.read_csv("build_dates.csv")
+b = pd.read_csv("results/build_dates.csv")
 b["q"] = b["clearing_quarter"].fillna(b["equipment_quarter"])
 d = b[b["q"].notna() & b["gee_naip_latest"].notna()].copy()
 per = pd.PeriodIndex(d["q"], freq="Q")
@@ -101,7 +101,7 @@ handles = [
 fig.legend(handles=handles, loc="lower center", ncol=3, frameon=False, fontsize=9,
            handletextpad=0.2, columnspacing=0.9, borderaxespad=0.2)
 fig.tight_layout(pad=0.4, h_pad=0.8, rect=(0, 0.04, 1, 1))
-fig.savefig("fig_naip_timeline.png", dpi=300, transparent=True)
+fig.savefig("figures/slides/fig_naip_timeline.png", dpi=300, transparent=True)
 plt.close(fig)
 
 
@@ -134,6 +134,6 @@ ax.set_title(f"Build date vs. NAIP photo date ({len(d)} US sites)", fontsize=12,
 ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.2), ncol=2, fontsize=10, frameon=False,
           handlelength=1, borderaxespad=0)
 fig.tight_layout(pad=0.4)
-fig.savefig("fig_naip_gap_hist.png", dpi=300, transparent=True)
+fig.savefig("figures/slides/fig_naip_gap_hist.png", dpi=300, transparent=True)
 plt.close(fig)
 print("Wrote fig_naip_timeline.png, fig_naip_gap_hist.png")

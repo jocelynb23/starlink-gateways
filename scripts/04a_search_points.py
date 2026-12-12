@@ -23,9 +23,9 @@ import sys
 import numpy as np
 import pandas as pd
 
-LABELS_CSV = "gateway_labels_2026-11-02.csv"
-POLY_CSV = "gateway_polygons.csv"
-OUT_CSV = "search_points.csv"
+LABELS_CSV = "data/labels/gateway_labels_2026-11-02.csv"
+POLY_CSV = "data/labels/gateway_polygons.csv"
+OUT_CSV = "results/search_points.csv"
 
 RADIUS_M = 500  # search circle radius; FCC offsets for found sites are <= 213 m
 TRACKER_FAR_M = 2000  # also search around the tracker point when it is this far away

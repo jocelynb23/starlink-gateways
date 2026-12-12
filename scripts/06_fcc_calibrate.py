@@ -4,7 +4,7 @@
 Inputs (same folder):
   sentinel_in_vs_ring_quarterly.csv   from 03_sentinel.js
   build_dates.csv                     from date_gateways.py (for gw_lat / gw_lon)
-  fcc_out/locations.csv               from fcc_starlink_gateways.py
+  data/fcc/locations.csv               from fcc_starlink_gateways.py
 
 FCC reference per polygon (nearest FCC station within MATCH_M):
   filed   = first_filed   (license application)
@@ -33,9 +33,9 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-SENTINEL_CSV = "sentinel_in_vs_ring_quarterly.csv"
-BUILD_CSV = "build_dates.csv"
-FCC_CSV = "fcc_out/locations.csv"
+SENTINEL_CSV = "data/gee_exports/sentinel_in_vs_ring_quarterly.csv"
+BUILD_CSV = "results/build_dates.csv"
+FCC_CSV = "data/fcc/locations.csv"
 MATCH_M = 1000
 LEAD_MONTHS = 12     # a pad is rarely cleared more than a year before the license application
 LAG_MONTHS = 6       # ... and should show up within ~two quarters after the "ready" paperwork
@@ -253,7 +253,7 @@ win = evaluate(CURRENT, all_idx, windowed=True)
 summary.append(summarize("current, search limited to FCC window", win))
 
 S = pd.DataFrame(summary)
-S.round(3).to_csv("fcc_calibration_summary.csv", index=False)
+S.round(3).to_csv("results/fcc_calibration_summary.csv", index=False)
 pd.set_option("display.width", 200)
 print("\nRESULTS (errors = Sentinel date - FCC anchor, months; anchor = first STA, else grant)")
 print(S.round(2).to_string(index=False))
@@ -264,7 +264,7 @@ for label, rows in [("current", cur), ("tuned_cv", cv_rows), ("earliest", ear), 
     out[f"{label}_date"] = [r["date"].date() if r else None for r in rows]
     out[f"{label}_err_mo"] = [round(r["err"], 1) if r else None for r in rows]
     out[f"{label}_in_window"] = [(r["lo"] <= r["date"] <= r["hi"]) if r else None for r in rows]
-out.to_csv("fcc_calibration.csv", index=False)
+out.to_csv("results/fcc_calibration.csv", index=False)
 
 # ---------------- figure ----------------
 fig, ax = plt.subplots(figsize=(8, 4))
@@ -278,5 +278,5 @@ ax.set_ylabel("polygons")
 ax.set_title("How far Sentinel construction dates land from FCC paperwork")
 ax.legend(fontsize=8)
 fig.tight_layout()
-fig.savefig("fcc_error_hist.png", dpi=150)
+fig.savefig("figures/fcc_error_hist.png", dpi=150)
 print("\nWrote fcc_calibration.csv, fcc_calibration_summary.csv, fcc_error_hist.png")

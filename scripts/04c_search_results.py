@@ -25,8 +25,8 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-LABELS_CSV = "gateway_labels_2026-11-02.csv"
-POINTS_CSV = "search_points.csv"
+LABELS_CSV = "data/labels/gateway_labels_2026-11-02.csv"
+POINTS_CSV = "results/search_points.csv"
 CLAIM_T = 0.3  # "gateway at the claimed spot" if max probability within CLAIM_M (set in 04b) >= this
 CHANGE_MIN = 0.1  # with the change filter, the claimed spot must also have changed this much
 # (first run: true gateway blobs changed by a median 0.12, false blobs 0.05; 0.2 rejected real gateways)
@@ -61,7 +61,7 @@ def haversine_m(lat1, lon1, lat2, lon2):
 
 
 # ---------------- load ----------------
-files = sorted(glob.glob("search_candidates_*.csv"))
+files = sorted(glob.glob("data/gee_exports/search_candidates_*.csv"))
 if not files:
     raise SystemExit("No search_candidates_*.csv found. Run 04b_search.js and download its exports here.")
 raw = pd.concat([pd.read_csv(f) for f in files], ignore_index=True)
@@ -145,7 +145,7 @@ for score in SCORES:
             metric_rows.append({"test_set": test_set, "ranking": score, "metric": col, "mean": ps[col].mean(),
                                 "min": ps[col].min(), "max": ps[col].max()})
 metrics = pd.DataFrame(metric_rows)
-metrics.round(3).to_csv("search_metrics.csv", index=False)
+metrics.round(3).to_csv("results/search_metrics.csv", index=False)
 
 ORDER = ["circles", "top1", "top3", "found_any_rank", "top_cand_dist_m_median",
          "false_cands_per_circle_median", "false_cands_per_circle_mean",
@@ -193,7 +193,7 @@ agg = ans.groupby("point_id").agg(
 out = points.merge(agg, left_on="point_id", right_index=True, how="inner")
 out["gateway_at_claim"] = (out["claim_prob_max"] >= CLAIM_T) & (out["claim_change_max"] >= CHANGE_MIN)
 out = out.sort_values(["has_truth", "best_score"], ascending=[True, False])
-out.round(4).to_csv("search_answers.csv", index=False)
+out.round(4).to_csv("results/search_answers.csv", index=False)
 unk = out[out["has_truth"] == 0]
 print(f"\nSITES WITHOUT A POLYGON (best candidate by {BEST_SCORE}): {len(unk)} circles; "
       f"gateway at claimed spot: {int(unk['gateway_at_claim'].sum())}")
@@ -226,6 +226,6 @@ if len(show):
     fig.colorbar(sc, ax=axes, shrink=0.6, label=f"{BEST_SCORE} score")
     fig.suptitle("Candidates around listed points with no confirmed gateway (red + = listed point, "
                  "dashed = 150 m, metres east/north; first seed)", fontsize=10)
-    fig.savefig("search_maps.png", dpi=130, bbox_inches="tight")
+    fig.savefig("figures/search_maps.png", dpi=130, bbox_inches="tight")
 
 print("\nWrote search_metrics.csv, search_answers.csv" + (", search_maps.png" if len(show) else ""))

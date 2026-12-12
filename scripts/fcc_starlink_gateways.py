@@ -20,8 +20,8 @@ Outputs (under --out):
   locations.geojson - same stations, for use with satellite tracks
 
 Usage:
-  python fcc_starlink_gateways.py --out fcc_out
-  python fcc_starlink_gateways.py --out fcc_out --doc-from 400000
+  python fcc_starlink_gateways.py --out data/fcc
+  python fcc_starlink_gateways.py --out data/fcc --doc-from 400000
 
 Changes 2026-11-29 (restored from the claude.ai chat and extended):
   * first_sta: earliest Special Temporary Authority filing for the call sign. SpaceX
@@ -862,7 +862,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--seeds", help="text file of extra SES-... file numbers, one per line")
     ap.add_argument("--notices", help="text file of extra docs.fcc.gov public notice URLs")
-    ap.add_argument("--out", default="fcc_out", help="output directory")
+    ap.add_argument("--out", default="data/fcc", help="output directory")
     ap.add_argument("--doc-from", type=int, default=359000,
                     help="first FCC DOC number to scan (Starlink gateways start ~2019)")
     ap.add_argument("--doc-to", type=int, default=0,

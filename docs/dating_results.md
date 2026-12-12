@@ -1,11 +1,11 @@
 # Dating gateway construction: embedding vs Sentinel
 
-Results from `date_gateways.py` (run 2026-11-05) on 94 gateway polygons. Full per-polygon table: `build_dates.csv`; figures: `build_timeline.png`, `flagged_sites.png`.
+Results from `scripts/date_gateways.py` (run 2026-11-05) on 94 gateway polygons. Full per-polygon table: `results/build_dates.csv`; figures: `figures/build_timeline.png`, `figures/flagged_sites.png`.
 
 ## Methods in one line each
 
-- **Embedding (`02c_build_year.js`)**: year-over-year cosine similarity of the annual satellite embedding, inside the polygon minus a 50–300 m ring; the year with the biggest local drop is the build year.
-- **Sentinel (`03_sentinel.js` + `date_gateways.py`)**: quarterly Sentinel-2 / Sentinel-1 composites, inside minus ring. A "step" is the quarter where the 4-quarter mean after it differs most from the 4-quarter mean before it. A step only counts if it's large enough and at least 2× the pre-step noise. NDVI drop or brightness rise = **clearing**; VV radar rise = **equipment**.
+- **Embedding (`gee/02c_build_year.js`)**: year-over-year cosine similarity of the annual satellite embedding, inside the polygon minus a 50–300 m ring; the year with the biggest local drop is the build year.
+- **Sentinel (`gee/03_sentinel.js` + `scripts/date_gateways.py`)**: quarterly Sentinel-2 / Sentinel-1 composites, inside minus ring. A "step" is the quarter where the 4-quarter mean after it differs most from the 4-quarter mean before it. A step only counts if it's large enough and at least 2× the pre-step noise. NDVI drop or brightness rise = **clearing**; VV radar rise = **equipment**.
 
 ## Results
 

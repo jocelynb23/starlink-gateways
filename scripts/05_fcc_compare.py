@@ -3,7 +3,7 @@
 
 Inputs (same folder):
   build_dates.csv          from date_gateways.py (Sentinel / embedding dates per polygon)
-  fcc_out/locations.csv    from fcc_starlink_gateways.py (one row per FCC ground station,
+  data/fcc/locations.csv    from fcc_starlink_gateways.py (one row per FCC ground station,
                            with first_filed / first_sta / first_granted)
 
 Each polygon is matched to the nearest FCC station within MATCH_M of its gateway point.
@@ -26,8 +26,8 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-BUILD_CSV = "build_dates.csv"
-FCC_CSV = "fcc_out/locations.csv"
+BUILD_CSV = "results/build_dates.csv"
+FCC_CSV = "data/fcc/locations.csv"
 MATCH_M = 1000          # FCC coordinates were within ~213 m of found gateways; allow slack
 EARLY_MONTHS = 12       # Sentinel step this far before first_filed = "before filing (suspect)"
 NEAR_MONTHS = 4.5       # |radar step - first STA| within this = match (±1 quarter + mid slack)
@@ -103,7 +103,7 @@ keep = ["poly_id", "name", "fcc_call_sign", "fcc_site_id", "fcc_location", "fcc_
         "clearing_quarter", "equipment_quarter", "fcc_first_filed", "fcc_first_sta", "fcc_first_granted",
         "clear_minus_filed_mo", "best_minus_filed_mo", "equip_minus_sta_mo", "equip_minus_granted_mo",
         *[f"{s}_minus_anchor_mo" for s in SIGNALS], "est_build_year", "flags", "verdict"]
-m[keep].sort_values(["verdict", "name"]).to_csv("fcc_dating_check.csv", index=False)
+m[keep].sort_values(["verdict", "name"]).to_csv("results/fcc_dating_check.csv", index=False)
 
 # ---------------- summary ----------------
 print("\nVERDICTS")
@@ -149,6 +149,6 @@ if len(p):
     ax.set_title("Sentinel construction dates vs FCC paperwork")
     ax.legend(fontsize=8, loc="upper left")
     fig.tight_layout()
-    fig.savefig("fcc_vs_sentinel.png", dpi=150)
+    fig.savefig("figures/fcc_vs_sentinel.png", dpi=150)
 
 print("\nWrote fcc_dating_check.csv" + (", fcc_vs_sentinel.png" if len(p) else ""))

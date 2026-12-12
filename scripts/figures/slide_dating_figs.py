@@ -41,7 +41,7 @@ def style(ax):
 # ---------------- slide 16: build years, split by NAIP visibility ----------------
 # From build_dates.csv (date_gateways.py). Best date = clearing quarter, else radar quarter.
 # Dates before 2019-04 are dropped: no Starlink gateway existed yet, so they are detector errors.
-b = pd.read_csv("build_dates.csv")
+b = pd.read_csv("results/build_dates.csv")
 b["q"] = b["clearing_quarter"].fillna(b["equipment_quarter"])
 d = b[b["q"].notna()].copy()
 d["start"] = pd.PeriodIndex(d["q"], freq="Q").start_time
@@ -86,7 +86,7 @@ ax.legend(loc="upper right", fontsize=10, frameon=False, handlelength=1, bordera
 fig.text(0.01, 0.01, f"Not shown: {len(outside)} sites NAIP doesn't cover (Australia, Alaska, Hawaii, others).",
          ha="left", va="bottom", fontsize=9, color=MUTED)
 fig.tight_layout(pad=0.4, rect=(0, 0.06, 1, 1))
-fig.savefig("fig_build_years.png", dpi=300, transparent=True)
+fig.savefig("figures/slides/fig_build_years.png", dpi=300, transparent=True)
 plt.close(fig)
 
 
@@ -98,7 +98,7 @@ def quarter_mid(q):
     return pd.Timestamp(year=y, month=3 * (k - 1) + 1, day=1) + pd.Timedelta(days=45)
 
 
-m = pd.read_csv("fcc_dating_check.csv")
+m = pd.read_csv("results/fcc_dating_check.csv")
 for c in ["fcc_first_sta", "fcc_first_granted"]:
     m[c] = pd.to_datetime(m[c], errors="coerce")
 m["anchor"] = m["fcc_first_sta"].fillna(m["fcc_first_granted"])
@@ -149,7 +149,7 @@ handles = [
 ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.45, -0.13), ncol=1, frameon=False,
           fontsize=10, handletextpad=0.3, borderaxespad=0, labelcolor=INK)
 fig.tight_layout(pad=0.4)
-fig.savefig("fig_fcc_vs_sentinel.png", dpi=300, transparent=True)
+fig.savefig("figures/slides/fig_fcc_vs_sentinel.png", dpi=300, transparent=True)
 plt.close(fig)
 
 print(f"radar {r_hit:.0%} (n={r_n}), clearing {c_hit:.0%} (n={c_n})")
@@ -158,7 +158,7 @@ print("Wrote fig_build_years.png, fig_fcc_vs_sentinel.png")
 
 # ---------------- slide 18: the FCC window, and Sentinel vs a random guess inside it ----------------
 LIGHT, ORANGE = "#bdbdbd", "#c64600"
-cal = pd.read_csv("fcc_calibration.csv",
+cal = pd.read_csv("results/fcc_calibration.csv",
                   parse_dates=["filed", "anchor", "lo", "hi", "windowed_date", "current_date"])
 
 # (a) timeline diagram for one example site
@@ -188,7 +188,7 @@ fig.text(0.01, 0.02, "Shaded: the FCC window, 12 months before applying to 6 mon
          "Orange: Sentinel's pick inside the window (Feb 2021).", ha="left", va="bottom", fontsize=10,
          color=INK, linespacing=1.35)
 fig.subplots_adjust(left=0.01, right=0.99, top=0.84, bottom=0.36)
-fig.savefig("fig_fcc_window.png", dpi=300, transparent=True)
+fig.savefig("figures/slides/fig_fcc_window.png", dpi=300, transparent=True)
 plt.close(fig)
 
 # (b) is Sentinel doing better than a random quarter inside the same window?
@@ -229,6 +229,6 @@ fig.legend(handles=[Patch(color=LIGHT, label="Random quarter in the window"),
            loc="lower left", bbox_to_anchor=(0, 0), ncol=2, fontsize=11, frameon=False,
            handlelength=1, columnspacing=1, borderaxespad=0)
 fig.tight_layout(pad=0.3, h_pad=0.6, rect=(0, 0.13, 1, 1))
-fig.savefig("fig_fcc_method_compare.png", dpi=300, transparent=True)
+fig.savefig("figures/slides/fig_fcc_method_compare.png", dpi=300, transparent=True)
 plt.close(fig)
 print("Wrote fig_fcc_window.png, fig_fcc_method_compare.png")

@@ -25,7 +25,7 @@ def quarter_mid(q):
     return pd.NaT if pd.isna(q) else pd.Period(q, freq="Q").start_time + pd.Timedelta(days=45)
 
 
-m = pd.read_csv("fcc_dating_check.csv")
+m = pd.read_csv("results/fcc_dating_check.csv")
 for c in ["fcc_first_sta", "fcc_first_granted"]:
     m[c] = pd.to_datetime(m[c], errors="coerce")
 m["fcc"] = m["fcc_first_sta"].fillna(m["fcc_first_granted"])
@@ -65,5 +65,5 @@ for i, (big, label, frac) in enumerate(rows):
 fig.text(0.02, 0.03, f"FCC date: SpaceX's first STA (early permission to operate).\n"
          f"{n} of the {n_matched} matched sites have a Sentinel date.",
          ha="left", va="bottom", fontsize=10, color=MUTED, linespacing=1.35)
-fig.savefig("fig_fcc_stats.png", dpi=300, transparent=True)
+fig.savefig("figures/slides/fig_fcc_stats.png", dpi=300, transparent=True)
 print("Wrote fig_fcc_stats.png")

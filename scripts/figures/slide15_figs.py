@@ -24,7 +24,7 @@ import matplotlib.dates as mdates
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 
-TS_CSV = sys.argv[1] if len(sys.argv) > 1 else "s1_site_timeseries.csv"
+TS_CSV = sys.argv[1] if len(sys.argv) > 1 else "data/gee_exports/s1_site_timeseries.csv"
 DECK_IN = Path.home() / "Downloads" / "AECC5544_Final_Presentation_dating_v3.pptx"   # updated in place
 DECK_OUT = Path(os.environ.get("DECK_OUT", Path.home() / "Downloads" / "AECC5544_Final_Presentation_dating_v3.pptx"))
 
@@ -90,7 +90,7 @@ ax.legend(handles=handles,
           loc="upper left", bbox_to_anchor=(-0.02, -0.12), ncol=2, fontsize=9.5, frameon=False,
           handlelength=1.4, borderaxespad=0, columnspacing=1.2)
 fig.tight_layout(pad=0.4)
-fig.savefig("fig_s1_inside_vs_ring.png", dpi=300, transparent=True)
+fig.savefig("figures/slides/fig_s1_inside_vs_ring.png", dpi=300, transparent=True)
 plt.close(fig)
 
 
@@ -122,7 +122,7 @@ ax.annotate("0–50 m gap:\nskipped", xy=(-half - 40, -half - 20), xytext=(-R + 
             arrowprops=dict(arrowstyle="-", color=INK, lw=1.2, shrinkA=2, shrinkB=0))
 ax.text(-R - 5, -R - 75, "Signal = inside − ring.\nSeasons and weather hit both,\nso they cancel out.",
         ha="left", va="center", fontsize=11, color=INK, linespacing=1.4)
-fig.savefig("fig_s1_site_map.png", dpi=300, transparent=True)
+fig.savefig("figures/slides/fig_s1_site_map.png", dpi=300, transparent=True)
 plt.close(fig)
 print("Wrote fig_s1_inside_vs_ring.png, fig_s1_site_map.png")
 
@@ -150,8 +150,8 @@ if DECK_IN.exists():
     ps[2].runs[0].text = (f"Equipment installed (~ {step_date:%b %Y}): radar jumps "
                           f"{max(gain):.0f} dB as metal goes up.")
     for path, pos, alt in [
-        ("fig_s1_site_map.png", POS_MAP, "Aerial photo of the gateway with the polygon and the 50-300 m ring outlined"),
-        ("fig_s1_inside_vs_ring.png", POS_CHART, "Radar brightness over time inside the gateway site vs the surrounding ring"),
+        ("figures/slides/fig_s1_site_map.png", POS_MAP, "Aerial photo of the gateway with the polygon and the 50-300 m ring outlined"),
+        ("figures/slides/fig_s1_inside_vs_ring.png", POS_CHART, "Radar brightness over time inside the gateway site vs the surrounding ring"),
     ]:
         pic = s.shapes.add_picture(path, *(Pt(v) for v in pos))
         pic._element.nvPicPr.cNvPr.set("descr", alt)
